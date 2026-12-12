@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bake My Day | 3D Cake Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#home" class="logo">🧁 Bake My Day</a>
+  <nav>
+    <a href="#menu">Cakes</a>
+    <a href="#builder">Build Yours</a>
+    <a href="#why">Why Us</a>
+    <a href="#contact">Visit</a>
+  </nav>
+  <button class="cart-btn" id="cartBtn">🛒 <span id="cartCount">0</span></button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="floaties" id="floaties"></div>
+
+  <div class="hero-text">
+    <p class="pill">✨ Freshly baked · 100% eggless options</p>
+    <h1><span>Bake</span> <span>My</span> <span>Day</span></h1>
+    <p class="sub">Dreamy, handcrafted cakes that look like art and taste like a hug. Drag the cake, pick a flavour, fall in love.</p>
+    <div class="swatches" id="heroSwatches"></div>
+    <div class="cta">
+      <a href="#menu" class="btn">Explore Cakes</a>
+      <a href="#builder" class="btn ghost">Design Your Own</a>
+    </div>
+  </div>
+
+  <div class="hero-cake">
+    <div class="scene" id="heroScene"></div>
+    <p class="hint">👆 drag to spin</p>
+  </div>
+</section>
+
+<div class="marquee"><div>
+  <span>🍰 Galaxy Glaze</span><span>☕ Filter Kaapi Tiramisu</span><span>🌹 Rose Gulkand</span><span>🦋 Butterfly Pea Lemon</span><span>🍪 Biscoff Lava</span><span>🥭 Mango Mojito</span><span>🖤 Black Sesame</span><span>🍌 Jaggery Banana</span>
+  <span>🍰 Galaxy Glaze</span><span>☕ Filter Kaapi Tiramisu</span><span>🌹 Rose Gulkand</span><span>🦋 Butterfly Pea Lemon</span><span>🍪 Biscoff Lava</span><span>🥭 Mango Mojito</span><span>🖤 Black Sesame</span><span>🍌 Jaggery Banana</span>
+</div></div>
+
+<!-- MENU -->
+<section class="section" id="menu">
+  <h2>Our <em>Signature</em> Cakes</h2>
+  <p class="lead">Eight one-of-a-kind creations. Hover to tilt, drag to rotate.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<!-- BUILDER -->
+<section class="section dark" id="builder">
+  <h2>Build Your <em>Dream</em> Cake</h2>
+  <p class="lead">Mix flavours, frosting and toppings and watch it come alive in 3D.</p>
+  <div class="builder">
+    <div class="builder-view"><div class="scene" id="builderScene"></div><p class="hint">👆 drag to spin</p></div>
+    <div class="builder-ctrl">
+      <h4>Sponge flavour</h4><div class="opts" id="optFlavor"></div>
+      <h4>Frosting colour</h4><div class="opts" id="optFrost"></div>
+      <h4>Tiers</h4><div class="opts" id="optTiers"></div>
+      <h4>Topping</h4><div class="opts" id="optTop"></div>
+      <div class="price-row"><span>Your cake</span><strong id="bPrice">₹0</strong></div>
+      <button class="btn full" id="bAdd">Add to cart 🛒</button>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section" id="why">
+  <h2>Why <em>You'll</em> Love Us</h2>
+  <div class="flips">
+    <div class="flip"><div class="flip-in"><div class="face front"><span>🌿</span><h3>Real Ingredients</h3></div><div class="face back"><p>Fresh butter, real fruit, single-origin cocoa. No premixes, ever.</p></div></div></div>
+    <div class="flip"><div class="flip-in"><div class="face front"><span>🎨</span><h3>Edible Art</h3></div><div class="face back"><p>Every cake is hand-finished by our decorators, so no two are identical.</p></div></div></div>
+    <div class="flip"><div class="flip-in"><div class="face front"><span>🚚</span><h3>Same-day Delivery</h3></div><div class="face back"><p>Order before 2 PM and we'll deliver it fresh, safe and on time.</p></div></div></div>
+    <div class="flip"><div class="flip-in"><div class="face front"><span>🥚</span><h3>Eggless Friendly</h3></div><div class="face back"><p>Every single cake can be made eggless, with the same fluffy texture.</p></div></div></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section tint">
+  <h2>Sweet <em>Words</em></h2>
+  <div class="reviews">
+    <blockquote>“The Galaxy cake got more attention than my birthday!” <cite>— Aarthi</cite></blockquote>
+    <blockquote>“Filter Kaapi Tiramisu is dangerously good. Ordered 3 times.” <cite>— Karthik</cite></blockquote>
+    <blockquote>“Rose Gulkand Cloud made our anniversary unforgettable.” <cite>— Meera</cite></blockquote>
+  </div>
+</section>
+
+<footer id="contact">
+  <div>
+    <h3>🧁 Bake My Day</h3>
+    <p>Baking happiness, one layer at a time.</p>
+  </div>
+  <div>
+    <p>📍 Your street, Your city</p>
+    <p>📞 +91 00000 00000</p>
+    <p>🕘 Open daily · 9 AM – 10 PM</p>
+  </div>
+  <p class="copy">© 2026 Bake My Day. Made with 💖 and sprinkles.</p>
+</footer>
+
+<!-- CART -->
+<aside class="drawer" id="drawer">
+  <div class="drawer-head"><h3>Your Cart</h3><button id="closeCart">✕</button></div>
+  <ul id="cartList"></ul>
+  <div class="drawer-foot">
+    <div class="price-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <button class="btn full" id="checkout">Checkout →</button>
+  </div>
+</aside>
+
+<!-- ORDER MODAL -->
+<div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+  <div class="modal-box">
+    <button class="modal-x" id="closeModal" aria-label="Close">✕</button>
+
+    <form id="orderForm">
+      <h3 id="orderTitle">🎂 Place Your Order</h3>
+
+      <div class="summary">
+        <ul id="sumList"></ul>
+        <div class="sum-row"><span>Subtotal</span><b id="sumSub">₹0</b></div>
+        <div class="sum-row"><span>Delivery</span><b id="sumFee">₹0</b></div>
+        <div class="sum-row total"><span>Total</span><b id="sumTotal">₹0</b></div>
+      </div>
+
+      <h4>Your details</h4>
+      <div class="fields">
+        <label>Full name *<input name="name" required minlength="2" maxlength="60" autocomplete="name" placeholder="e.g. Priya Raman"></label>
+        <label>Phone number *<input name="phone" required inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel" placeholder="10-digit mobile number" title="Enter a valid 10-digit Indian mobile number"></label>
+        <label class="wide">Email (optional)<input name="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+      </div>
+
+      <h4>Delivery or pickup</h4>
+      <div class="choice">
+        <label><input type="radio" name="mode" value="delivery" checked><span>🚚 Home delivery (+₹99)</span></label>
+        <label><input type="radio" name="mode" value="pickup"><span>🏪 Pick up from shop (free)</span></label>
+      </div>
+
+      <div class="fields" id="addrFields">
+        <label class="wide">Delivery address *<textarea name="address" rows="2" maxlength="200" autocomplete="street-address" placeholder="House / flat no., street, area"></textarea></label>
+        <label>City *<input name="city" maxlength="40" autocomplete="address-level2" placeholder="City"></label>
+        <label>Pincode *<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="postal-code" placeholder="6-digit pincode"></label>
+        <label class="wide">Landmark (optional)<input name="landmark" maxlength="80" placeholder="Near temple, opposite school..."></label>
+      </div>
+
+      <h4>When do you need it?</h4>
+      <div class="fields">
+        <label>Date *<input name="date" type="date" required></label>
+        <label>Time slot *
+          <select name="slot" required>
+            <option value="">Choose a slot</option>
+            <option>10 AM – 12 PM</option>
+            <option>12 PM – 2 PM</option>
+            <option>2 PM – 5 PM</option>
+            <option>5 PM – 8 PM</option>
+          </select>
+        </label>
+      </div>
+
+      <h4>Extras</h4>
+      <div class="fields">
+        <label class="wide">Message on cake (optional)<input name="message" maxlength="40" placeholder="Happy Birthday Ammu!"></label>
+        <label class="wide">Special instructions (optional)<textarea name="notes" rows="2" maxlength="200" placeholder="Eggless, less sugar, allergies..."></textarea></label>
+        <label class="wide">Payment
+          <select name="payment">
+            <option>Cash on delivery / pickup</option>
+            <option>UPI on delivery / pickup</option>
+          </select>
+        </label>
+      </div>
+
+      <button type="submit" class="btn full" id="placeBtn">Place Order 🎉</button>
+      <p class="fine">We'll call you on this number to confirm your order.</p>
+    </form>
+
+    <div class="success" id="orderSuccess" hidden>
+      <div class="big">🎉</div>
+      <h3>Order placed!</h3>
+      <p>Thank you, <b id="okName"></b>! Your order id is <b id="okId"></b>.</p>
+      <p class="fine" id="okWhen"></p>
+      <a class="btn full" id="okWa" target="_blank" rel="noopener">Send order to shop on WhatsApp 💬</a>
+      <button class="btn ghost-dark full" id="okClose">Back to shop</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
